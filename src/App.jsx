@@ -6,17 +6,29 @@ import myPhoto from './assets/himanshu profile image.jpg';
 import farmingPhoto from './assets/smart-farming.png';
 import hostelPhoto from './assets/hostel.png';
 import portfolioPhoto from './assets/portfolio.png';
-import {FaHtml5,FaCss3Alt,FaJs,FaReact,FaNodeJs,FaGitAlt,FaGithub,} from "react-icons/fa";
+import fitzone from './assets/fitzone.jpeg'
+import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaGitAlt, FaGithub, } from "react-icons/fa";
 
-import { SiTailwindcss, SiExpress, SiMongodb,} from "react-icons/si";
+import { SiTailwindcss, SiExpress, SiMongodb, } from "react-icons/si";
 import { motion } from "framer-motion";
 const App = () => {
   const projects = [
+
+    {
+      title: "FitZone Gym Management System",
+      description:
+        "Developed a MERN Stack based Gym Management System to manage gym operations, including member management, membership plans, online payments using Razorpay, attendance tracking, workout management, progress tracking, trainer management, and revenue reports.",
+      tech: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Razorpay"],
+      github: "https://github.com/Himanshu7618/FitZone-Gym-Management",
+      live: "https://fit-zone-gym-management-xi.vercel.app/",
+      image: fitzone,
+    },
+
     {
       title: "Hostel management system",
       description:
         "Developed a MERN Stack based Hostel Management System to streamline hostel operations, including student registration, room management, occupancy tracking, and secure data management.",
-      tech: ["React", "Node.js","Express.js", "MongoDB"],
+      tech: ["React", "Node.js", "Express.js", "MongoDB"],
       github: "https://github.com/Himanshu7618/Hostel-Management-System",
       live: "https://hostel-management-system-acme209.vercel.app",
       image: hostelPhoto,
@@ -25,7 +37,7 @@ const App = () => {
       title: "Smart Farming System",
       description:
         "A full-stack farming platform that helps farmers manage crops, monitor farming activities, and access agricultural information",
-      tech: ["React","Node.js", "Express.js", "MongoDB"],
+      tech: ["React", "Node.js", "Express.js", "MongoDB"],
       github: "https://github.com/Himanshu7618/Smart-farming.git",
       live: "https://smart-farming-three.vercel.app/",
       image: farmingPhoto,
@@ -41,18 +53,18 @@ const App = () => {
     },
   ];
 
-const skills = [
-  { name: "HTML", icon: <FaHtml5 size={35} /> },
-  { name: "CSS", icon: <FaCss3Alt size={35} /> },
-  { name: "Tailwind CSS", icon: <SiTailwindcss size={35} /> },
-  { name: "JavaScript", icon: <FaJs size={35} /> },
-  { name: "React.js", icon: <FaReact size={35} className="animate-spin"/> },
-  { name: "Node.js", icon: <FaNodeJs size={35} /> },
-  { name: "Express.js", icon: <SiExpress size={35} /> },
-  { name: "MongoDB", icon: <SiMongodb size={35} /> },
-  { name: "Git", icon: <FaGitAlt size={35} /> },
-  { name: "GitHub", icon: <FaGithub size={35} /> },
-];
+  const skills = [
+    { name: "HTML", icon: <FaHtml5 size={35} /> },
+    { name: "CSS", icon: <FaCss3Alt size={35} /> },
+    { name: "Tailwind CSS", icon: <SiTailwindcss size={35} /> },
+    { name: "JavaScript", icon: <FaJs size={35} /> },
+    { name: "React.js", icon: <FaReact size={35} className="animate-spin" /> },
+    { name: "Node.js", icon: <FaNodeJs size={35} /> },
+    { name: "Express.js", icon: <SiExpress size={35} /> },
+    { name: "MongoDB", icon: <SiMongodb size={35} /> },
+    { name: "Git", icon: <FaGitAlt size={35} /> },
+    { name: "GitHub", icon: <FaGithub size={35} /> },
+  ];
 
   return (
     <div className="bg-slate-950 text-white min-h-screen">
@@ -91,11 +103,11 @@ const skills = [
 
       {/* Hero Section */}
       <motion.section
-  initial={{ opacity: 0, y: 50 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 1 }}
-  className="flex flex-col justify-center items-center"
->
+        initial={{ opacity: 0, y: 50 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1 }}
+        className="flex flex-col justify-center items-center"
+      >
         <img
           src={myPhoto}
           alt="profile"
@@ -107,7 +119,7 @@ const skills = [
         </h1>
 
         <p className="text-gray-400 max-w-2xl text-lg">
-         MERN Stack Developer | Web Development Intern at PiSoft Informatics Pvt. Ltd. | Building modern, responsive and scalable web applications.
+          MERN Stack Developer | Web Development Intern at PiSoft Informatics Pvt. Ltd. | Building modern, responsive and scalable web applications.
         </p>
 
         <div className="flex gap-5 mt-8">
@@ -134,13 +146,13 @@ const skills = [
         <h2 className="text-4xl font-bold mb-8 text-cyan-400">About Me</h2>
 
         <p className="text-gray-300 leading-8 text-lg">
-        Computer Science student at Shobhit University Gangoh and
-         Web Development Intern at PiSoft Informatics Pvt. Ltd.
+          Computer Science student at Shobhit University Gangoh and
+          Web Development Intern at PiSoft Informatics Pvt. Ltd.
           Passionate about building modern, responsive web
-           applications using React.js, Node.js, Express.js, and MongoDB.
-            Focused on creating efficient solutions and continuously
-             improving my full-stack development skills through real-world
-              projects and hands-on experience.
+          applications using React.js, Node.js, Express.js, and MongoDB.
+          Focused on creating efficient solutions and continuously
+          improving my full-stack development skills through real-world
+          projects and hands-on experience.
         </p>
       </section>
 
@@ -169,11 +181,11 @@ const skills = [
 
         <div className="grid md:grid-cols-3 gap-8">
           {projects.map((project, index) => (
-           <motion.div
-            key={index}
-            whileHover={{ scale: 1.05 }}
-            className="bg-gray-900 rounded-2xl ..."
-          >
+            <motion.div
+              key={index}
+              whileHover={{ scale: 1.05 }}
+              className="bg-gray-900 rounded-2xl ..."
+            >
               {project.image ? (
                 <img
                   src={project.image}
@@ -274,7 +286,7 @@ const skills = [
 
       {/* Footer */}
       <footer className="text-center py-6 border-t border-gray-800 text-gray-500">
-       Built with React.js, Tailwind CSS & ❤️ by Himanshu Choudhary
+        Built with React.js, Tailwind CSS & ❤️ by Himanshu Choudhary
       </footer>
     </div>
   );
